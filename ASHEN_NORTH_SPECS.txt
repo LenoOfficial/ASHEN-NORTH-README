@@ -1,0 +1,176 @@
+ASHEN NORTH SYSTEM REQUIREMENTS & PERFORMANCE TARGETS The Elder Scrolls
+V: Skyrim Special Edition
+============================================================
+
+ABOUT THESE REQUIREMENTS
+
+These are provisional planning specifications for ASHEN NORTH, not
+verified benchmark results. The final requirements must be tested
+against the completed Wabbajack installation, its exact textures, LOD,
+grass, lighting and ENB settings.
+
+Performance varies by location, combat, mod configuration, display
+resolution and graphics settings. Dense cities, forests and distant
+landscapes can be more demanding than interiors.
+
+ASHEN NORTH is designed for a visually enhanced Skyrim experience. An
+SSD is strongly recommended, and 32 GB of system RAM is the recommended
+target for a heavily modded installation.
+
+SUPPORTED GAME & SOFTWARE
+
+Game: The Elder Scrolls V: Skyrim Special Edition (PC) Mod manager: Mod
+Organizer 2 Installer: Wabbajack Operating system: Windows 10 or Windows
+11, 64-bit
+
+Use only the Skyrim runtime version named on the specific ASHEN NORTH
+release page. SKSE, Address Library and other version-dependent tools
+must match that runtime. Do not update Skyrim mid-playthrough or assume
+a new game update is compatible.
+
+RESOLUTION & HARDWARE TIERS
+
+1.  MINIMUM — 1080p Target resolution: 1920 x 1080 Graphics: Low to
+    medium; reduce shadows, grass and ENB effects as needed.
+
+-   CPU: AMD Ryzen 5 3600 / Intel Core i5-10400 or comparable 6-core CPU
+-   GPU: NVIDIA GeForce RTX 2060 8 GB / AMD Radeon RX 6600 8 GB or
+    similar
+-   System RAM: 16 GB minimum
+-   VRAM: 8 GB minimum
+-   Storage: SSD; plan for at least 250 GB free during installation
+-   Performance aim: Around 30 FPS, depending on the area and settings
+
+This tier is a starting point, not a guarantee that every included
+visual feature will run smoothly. ENB may need to be disabled or
+reduced.
+
+2.  RECOMMENDED — 1080p / 1440p Target resolution: 1920 x 1080 or 2560 x
+    1440 Graphics: High settings with the intended visual configuration.
+
+-   CPU: AMD Ryzen 7 5800X / Intel Core i7-12700 or comparable
+-   GPU: NVIDIA GeForce RTX 4070 12 GB / AMD Radeon RX 7800 XT 16 GB or
+    comparable
+-   System RAM: 32 GB
+-   VRAM: 12 GB or more recommended
+-   Storage: NVMe SSD; plan for at least 350 GB free during installation
+-   Performance aim: Around 60 FPS at 1080p; 1440p performance depends
+    on ENB, LOD and shadow settings
+
+3.  HIGH-END — 1440p Target resolution: 2560 x 1440 Graphics: High to
+    ultra settings, higher-resolution textures and demanding visual
+    effects.
+
+-   CPU: AMD Ryzen 7 7800X3D / Intel Core i7-14700K or comparable
+-   GPU: NVIDIA GeForce RTX 4070 Ti SUPER 16 GB / RTX 4080 16 GB, or AMD
+    Radeon RX 7900 XT 20 GB or comparable
+-   System RAM: 32 GB; 64 GB is useful for heavy multitasking
+-   VRAM: 16 GB recommended
+-   Storage: NVMe SSD; plan for at least 350 GB free during installation
+-   Performance aim: Around 60 FPS, subject to the final modlist
+    settings
+
+4.  ULTRA — 4K Target resolution: 3840 x 2160 Graphics: High to ultra
+    settings. Some settings may need to be reduced to maintain a stable
+    frame rate.
+
+-   CPU: AMD Ryzen 7 7800X3D / Intel Core i7-14700K or comparable
+-   GPU: NVIDIA GeForce RTX 4080 SUPER 16 GB / RTX 4090 24 GB, or AMD
+    Radeon RX 7900 XTX 24 GB or comparable
+-   System RAM: 32 GB minimum recommended; 64 GB for demanding
+    multitasking
+-   VRAM: 16 GB minimum recommended; 20-24 GB provides more headroom
+-   Storage: NVMe SSD; plan for at least 350 GB free during installation
+-   Performance aim: Approximately 40-60 FPS depending on scene and
+    settings
+
+4K performance is especially dependent on GPU power, VRAM, ENB and
+high-resolution texture choices. Upscaling may help where supported, but
+results will vary.
+
+STORAGE & INSTALLATION SPACE
+
+-   Install ASHEN NORTH on an SSD. An NVMe SSD is recommended.
+-   Avoid installing the game or modlist inside protected Windows
+    folders such as Program Files.
+-   Keep the Wabbajack download directory separate from the MO2
+    installation directory.
+-   Ensure there is enough free space for downloads, installation and
+    temporary files.
+-   The 250 GB and 350 GB figures above are provisional planning
+    allowances, not confirmed final download or installed sizes.
+-   The final release page should state the measured download size,
+    installed size and recommended free space after the list is
+    complete.
+
+GRAPHICS & DISPLAY NOTES
+
+-   1080p is the most accessible resolution.
+-   1440p is a good balance between image quality and performance.
+-   4K requires substantially more GPU power and VRAM.
+-   ENB and advanced lighting can have a significant performance cost.
+-   High shadow resolution, dense grass, complex forests and distant LOD
+    can also reduce frame rate.
+-   Lowering resolution, shadow quality, grass density or ENB effects
+    can improve performance.
+-   Use the graphics configuration supplied with the modlist as the
+    starting point.
+
+MEMORY
+
+16 GB RAM: Minimum planning target; close other applications and expect
+possible limitations in demanding areas.
+
+32 GB RAM: Recommended for the full modded experience.
+
+64 GB RAM: Optional. Useful for heavy multitasking, content creation or
+other demanding applications running alongside the game. It does not
+automatically increase FPS.
+
+VRAM is separate from system RAM. A graphics card with more VRAM can
+better accommodate high-resolution textures and demanding visual
+settings.
+
+GENERAL INSTALLATION REQUIREMENTS
+
+-   A legitimate, supported PC copy of Skyrim Special Edition.
+-   The exact game runtime specified by the ASHEN NORTH release.
+-   Wabbajack and the supplied installation instructions.
+-   Sufficient SSD space for downloads and the completed installation.
+-   A stable internet connection for downloading mods.
+-   Permission to access the installation and download folders.
+-   Drivers appropriate for your graphics card.
+
+IMPORTANT COMPATIBILITY NOTES
+
+-   Do not update Skyrim until the ASHEN NORTH release confirms support.
+-   Do not manually update SKSE or other bundled tools.
+-   Do not install extra mods without checking compatibility.
+-   Do not remove or reorder mods unless the instructions say it is
+    safe.
+-   Start a new save when instructed by the release documentation.
+-   Back up saves and configuration files before making changes.
+
+PERFORMANCE DISCLAIMER
+
+The FPS targets in this document are estimates for choosing hardware.
+They are not guaranteed results or official benchmarks.
+
+Actual performance can differ substantially between locations and
+installations. The final ASHEN NORTH release should include tested
+benchmarks for representative hardware at 1080p, 1440p and 4K before
+these figures are advertised as official requirements.
+
+FINAL RELEASE DETAILS TO CONFIRM
+
+Before publishing the list, fill in the following with tested values:
+
+Supported Skyrim runtime: [CONFIRM] SKSE version: [CONFIRM] Wabbajack
+version: [CONFIRM] Download size: [MEASURE] Installed size: [MEASURE]
+Recommended free disk space: [MEASURE] ENB included by default:
+[CONFIRM] Upscaling support: [CONFIRM] Tested minimum GPU: [TEST] Tested
+recommended GPU: [TEST]
+
+============================================================ ASHEN NORTH
+Rediscover the world. Embrace the cold. Begin again.
+============================================================
